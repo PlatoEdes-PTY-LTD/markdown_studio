@@ -1,0 +1,11 @@
+{
+  "name": "markdown-studio-tests",
+  "private": true,
+  "description": "Browser tests for Markdown Studio",
+  "scripts": {
+    "test": "node run.js"
+  },
+  "devDependencies": {
+    "playwright": "1.49.1"
+  }
+}
