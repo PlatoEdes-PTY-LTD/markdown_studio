@@ -2,11 +2,14 @@
 
 **Write in Markdown. See it as you go.** Markdown Studio is a free, single-file browser app for editing Markdown. Open a whole folder, browse its folders and files in a tree, edit any Markdown file, and see the HTML preview update as you type. Save goes straight back to your disk.
 
-- **[Open Markdown Studio](markdown-studio.html)**
+- **[Open Markdown Studio](https://platoedes-pty-ltd.github.io/markdown_studio/markdown-studio.html)**: the app, ready to use in your browser
+- **[Website](https://platoedes-pty-ltd.github.io/markdown_studio/)**: features, shortcuts and download
 - **[Read the technical documentation](markdown-studio-technical-documentation.md)**
 - **[View the changelog](CHANGELOG.md)**
 
 No installation, account, or server is required. The app works offline after you download the HTML file.
+
+This repository ([github.com/PlatoEdes-PTY-LTD/markdown_studio](https://github.com/PlatoEdes-PTY-LTD/markdown_studio)) holds the app, its website and its tests. The website is published with GitHub Pages at **https://platoedes-pty-ltd.github.io/markdown_studio/**.
 
 ## Features
 
@@ -29,9 +32,8 @@ No installation, account, or server is required. The app works offline after you
 
 ## Quick start
 
-1. Download `markdown-studio.html`.
-2. Open it in a modern browser.
-3. Click **Open folder** and choose a folder.
+1. Open **[Markdown Studio](https://platoedes-pty-ltd.github.io/markdown_studio/markdown-studio.html)** in a modern browser, or download `markdown-studio.html` from the [website](https://platoedes-pty-ltd.github.io/markdown_studio/) and open it from your disk.
+2. Click **Open folder** and choose a folder.
 
 ### Which browser?
 
@@ -77,6 +79,20 @@ The full list of calls is in the [technical documentation](markdown-studio-techn
 ## Privacy
 
 There is no server. The app reads and writes only the folder or files you choose, in your browser. Nothing is uploaded. Preferences (theme, view, sidebar width) are kept in the browser's local storage, and the last folder's handle in IndexedDB so it can be reopened.
+
+## Repository layout
+
+| Path | What it is |
+|---|---|
+| `markdown-studio.html` | The app: one self-contained HTML file. |
+| `index.html` | The website's home page (GitHub Pages serves it at https://platoedes-pty-ltd.github.io/markdown_studio/). |
+| `markdown-studio-icon.svg` | The icon. |
+| `markdown-studio-technical-documentation.md` | How the app is built. |
+| `CHANGELOG.md` | Release notes. |
+| `tests/` | Browser tests. |
+| `v1/` | The earlier prototype, kept for reference. |
+
+GitHub Pages publishes the repository root, so every change to `markdown-studio.html` or `index.html` on the published branch goes live on the website.
 
 ## Tests
 
