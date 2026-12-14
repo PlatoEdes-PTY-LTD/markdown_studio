@@ -89,6 +89,7 @@ There is no server. The app reads and writes only the folder or files you choose
 | `markdown-studio-icon.svg` | The icon. |
 | `markdown-studio-technical-documentation.md` | How the app is built. |
 | `CHANGELOG.md` | Release notes. |
+| `LICENSE` | The MIT license. |
 | `tests/` | Browser tests. |
 | `v1/` | The earlier prototype, kept for reference. |
 
@@ -97,6 +98,10 @@ GitHub Pages publishes the repository root, so every change to `markdown-studio.
 ## Tests
 
 Browser tests live in [`tests/`](tests/README.md): `cd tests && npm install && npm test`.
+
+## License
+
+[MIT](LICENSE). The embedded Vue 3 (MIT), marked (MIT) and DOMPurify (Apache-2.0 / MPL-2.0) libraries keep their own licenses.
 
 ## Credits
 
